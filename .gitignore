@@ -1,0 +1,5 @@
+venv/
+executed_hw7.ipynb
+extract_images.py
+generate_nb.py
+.ipynb_checkpoints/
